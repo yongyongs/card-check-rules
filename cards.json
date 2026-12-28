@@ -1,39 +1,403 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "updatedAt": "2026-12-28",
   "cards": [
     {
-      "id": "hyundai-m-ed2",
-      "brand": "현대카드",
-      "name": "현대카드M 경차전용 Ed2",
-      "short": "현대카드M",
+      "id": "shinhan-mr-life",
+      "brand": "신한카드",
+      "name": "신한카드 Mr.Life",
+      "short": "Mr.Life",
       "cancelRule": "approvalMonth",
-      "tiers": [{ "amt": 300000, "benefit": 0 }],
-      "fuel": { "grade": "gasoline", "perL": 150 },
-      "note": "SK에너지·HD현대오일뱅크 주유 리터당 150원 할인 + M포인트 적립",
-      "keywords": ["현대카드M", "경차전용", "Ed2"],
-      "exclusions": ["할인받은 주유액", "세금·공과금", "아파트관리비", "무이자할부"]
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        },
+        {
+          "amt": 500000,
+          "benefit": 0
+        },
+        {
+          "amt": 1000000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "gasoline",
+        "perL": 60
+      },
+      "note": "공과금·편의점·병원·세탁 10%, 야간 온라인쇼핑·택시·식음료 10%, 주말 마트 10%·주유 60원/L (전월 30/50/100만)",
+      "keywords": [
+        "Mr.Life",
+        "미스터라이프",
+        "신한 Mr.Life"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
     },
     {
-      "id": "kb-lgu-simplelight",
-      "brand": "KB국민",
-      "name": "KB국민 LGU+심플라이트",
-      "short": "KB LGU+",
-      "cancelRule": "cancelMonth",
-      "tiers": [{ "amt": 300000, "benefit": 12000 }, { "amt": 700000, "benefit": 17000 }],
-      "fuel": { "grade": "none", "perL": 0 },
-      "note": "통신비 자동납부 할인 · 1구간 12,000원 / 2구간 17,000원",
-      "keywords": ["LGU+", "심플라이트", "LG유플러스"],
-      "exclusions": ["할인받은 통신비 자동이체", "세금·관리비", "무이자할부"],
-      "recommend": {
-        "match": "LGU+",
-        "tags": "통신비 월 12,000원 할인",
-        "fee": "연회비 없음",
-        "require": 300000,
-        "cap": 12000,
-        "rates": {}
-      }
+      "id": "shinhan-cheoeum-anniverse",
+      "brand": "신한카드",
+      "name": "신한카드 처음(ANNIVERSE)",
+      "short": "처음",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "음식·생활·패션 5% 적립 · 통신·구독·멤버십 최대 20% 적립 · 소비관리 보너스 매월 최대 1만P · 30만원 이상",
+      "keywords": [
+        "처음",
+        "ANNIVERSE",
+        "애니버스",
+        "신한 처음"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
+    },
+    {
+      "id": "shinhan-deep-oil",
+      "brand": "신한카드",
+      "name": "신한카드 Deep Oil",
+      "short": "Deep Oil",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "4개정유사 10% 할인 · 차량서비스 10% 할인 · 편의점/커피/택시 5% 할인 · 30만원 이상",
+      "keywords": [
+        "Deep Oil",
+        "딥오일",
+        "주유"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
+    },
+    {
+      "id": "shinhan-deep-store",
+      "brand": "신한카드",
+      "name": "신한카드 Deep Store",
+      "short": "Deep Store",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "생활쇼핑가맹점 ~15% 할인 · 커피전문점/제과점 10% 할인 · 복합쇼핑몰/마트 10% 주말할인 · 30만원 이상",
+      "keywords": [
+        "Deep Store",
+        "딥스토어",
+        "쇼핑"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
+    },
+    {
+      "id": "shinhan-point-plan",
+      "brand": "신한카드",
+      "name": "신한카드 Point Plan",
+      "short": "Point Plan",
+      "cancelRule": "approvalMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내 가맹점 최대 3% 적립 · 주말 외식비 1천 포인트 적립 · 도시가스/전기요금 1천 포인트 적립 · 전월실적 없음",
+      "keywords": [
+        "Point Plan",
+        "포인트플랜"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
+    },
+    {
+      "id": "shinhan-point-plan-plus",
+      "brand": "신한카드",
+      "name": "신한카드 Point Plan+",
+      "short": "Point Plan+",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        },
+        {
+          "amt": 800000,
+          "benefit": 0
+        },
+        {
+          "amt": 1200000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내 결제금액 최대 3% 적립 · 주말 외식비 1천 포인트 적립 · OTT 최대 2천 포인트 적립 · 40만원 이상",
+      "keywords": [
+        "Point Plan+",
+        "포인트플랜플러스"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
+    },
+    {
+      "id": "shinhan-simple-plan-plus",
+      "brand": "신한카드",
+      "name": "신한카드 Simple Plan+",
+      "short": "Simple Plan+",
+      "cancelRule": "approvalMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "실적·한도 없이 국내 1.5% 할인 · 실적·한도 없이 해외 2% 할인 · 마트/병원/주유 3만원 웰컴 캐시백 · 전월실적 없음",
+      "keywords": [
+        "Simple Plan+",
+        "심플플랜"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
+    },
+    {
+      "id": "shinhan-hi-point-plan-plus",
+      "brand": "신한카드",
+      "name": "신한카드 Hi-Point Plan+",
+      "short": "Hi-Point Plan+",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        },
+        {
+          "amt": 1000000,
+          "benefit": 0
+        },
+        {
+          "amt": 1500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "전월 50/100/150만 구간별 최대 2% 기본·6% 특별 적립 · 통합 월 7만 포인트 한도",
+      "keywords": [
+        "Hi-Point Plan+",
+        "하이포인트"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
+    },
+    {
+      "id": "shinhan-hi-point",
+      "brand": "신한카드",
+      "name": "신한카드 Hi-Point",
+      "short": "Hi-Point",
+      "cancelRule": "approvalMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "gasoline",
+        "perL": 60
+      },
+      "note": "전국가맹점 0.2~2.0% 적립 · 특정가맹점 1~5% 적립 · 에이치디현대오일뱅크 60원/L 적립 · 전월실적 없음 (단종)",
+      "keywords": [
+        "Hi-Point",
+        "하이포인트"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
+    },
+    {
+      "id": "shinhan-gudok-johayo",
+      "brand": "신한카드",
+      "name": "신한카드 구독 좋아요",
+      "short": "구독 좋아요",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "디지털구독 100% 할인 · 정기결제 자동이체 1천원 할인 · 생활 서비스 10% 할인 · 40만원 이상",
+      "keywords": [
+        "구독 좋아요",
+        "구독 좋아요 카드",
+        "디지털구독"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
+    },
+    {
+      "id": "shinhan-sol-travel-check",
+      "brand": "신한카드",
+      "name": "신한카드 SOL트래블 체크",
+      "short": "SOL트래블",
+      "cancelRule": "approvalMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "해외 이용 수수료 면제 · 더라운지 무료 입장 · 해외 대중교통 1% 할인 · 전월실적 없음",
+      "keywords": [
+        "SOL트래블",
+        "SOL트래블 체크",
+        "트래블"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
+    },
+    {
+      "id": "k-pass-shinhan-check",
+      "brand": "신한카드",
+      "name": "K-패스 신한카드 체크",
+      "short": "K-패스 체크",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 200000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "대중교통 10% 할인 · 간편결제 2% 할인 · 생활 부문 2% 할인 · 20만원 이상",
+      "keywords": [
+        "K-패스",
+        "K패스",
+        "신한 K-패스"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
     },
     {
       "id": "shinhan-deep-dream",
@@ -41,18 +405,548 @@
       "name": "신한카드 Deep Dream",
       "short": "Deep Dream",
       "cancelRule": "approvalMonth",
-      "tiers": [{ "amt": 300000, "benefit": 0 }],
-      "fuel": { "grade": "none", "perL": 0 },
-      "note": "커피·베이커리 20% 할인 (전월 30만원 이상)",
-      "keywords": ["Deep Dream", "딥드림"],
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        },
+        {
+          "amt": 600000,
+          "benefit": 0
+        },
+        {
+          "amt": 1200000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "gasoline",
+        "perL": 80
+      },
+      "note": "무실적 0.7% 적립 + DREAM 영역 최대 3.5% · 주말 주유 80원/L · 택시 3·6·9회 2천원 할인 (단종)",
+      "keywords": [
+        "Deep Dream",
+        "딥드림"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
+    },
+    {
+      "id": "shinhan-deep-dream-platinum-plus",
+      "brand": "신한카드",
+      "name": "신한카드 Deep Dream Platinum+",
+      "short": "Deep Dream P+",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        },
+        {
+          "amt": 1000000,
+          "benefit": 0
+        },
+        {
+          "amt": 1500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "gasoline",
+        "perL": 80
+      },
+      "note": "전월 50만 이상 DREAM 영역 최대 5.5% 적립 · 주말 주유 80원/L · 택시 할인 (단종)",
+      "keywords": [
+        "Deep Dream Platinum",
+        "딥드림 플래티넘"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
+    },
+    {
+      "id": "shinhan-the-more",
+      "brand": "신한카드",
+      "name": "신한카드 더모아(The More)",
+      "short": "더모아",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "5천원 이상 결제 1천원 미만 자투리 포인트 적립(최대 999원) · 월 한도 없음 (단종·유효기간 만료)",
+      "keywords": [
+        "더모아",
+        "The More",
+        "자투리 적립"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·각종 수수료·이자",
+        "기프트·선불카드 구매·충전",
+        "상품권·선불전자지급수단 구매",
+        "국세·지방세·환경개선부담금",
+        "4대보험(국민연금·건강·고용·산재)",
+        "아파트관리비·전기·가스·수도",
+        "무이자할부·거래 취소금액"
+      ]
+    },
+    {
+      "id": "kb-my-wesh",
+      "brand": "KB국민",
+      "name": "KB국민 My WE:SH 카드",
+      "short": "My WE:SH",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "KB Pay 10% 할인 · 음식점 10% 할인 · 서비스팩 3개 중 1개 선택할인 · 40만원 이상",
+      "keywords": [
+        "My WE:SH",
+        "마이위시",
+        "KB My WE:SH"
+      ],
+      "exclusions": [
+        "할인받은 이용금액 전체",
+        "무이자할부 이용금액",
+        "단기·장기카드대출(현금서비스·카드론)",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·각종 세금·공과금",
+        "초·중·고 납입금·대학등록금",
+        "4대보험료·수수료·이자·연회비",
+        "교통요금·취소금액"
+      ]
+    },
+    {
+      "id": "kb-wesh-travel",
+      "brand": "KB국민",
+      "name": "KB국민 WE:SH Travel",
+      "short": "WE:SH Travel",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "해외 이용 수수료 1.25% 면제 · 해외 이용 금액 100% 환율우대 · 쇼핑・커피・편의점・영화관 10% 할인 · 30만원 이상",
+      "keywords": [
+        "WE:SH Travel",
+        "위시 트래블",
+        "트래블"
+      ],
+      "exclusions": [
+        "할인받은 이용금액 전체",
+        "무이자할부 이용금액",
+        "단기·장기카드대출(현금서비스·카드론)",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·각종 세금·공과금",
+        "초·중·고 납입금·대학등록금",
+        "4대보험료·수수료·이자·연회비",
+        "교통요금·취소금액"
+      ]
+    },
+    {
+      "id": "kb-wesh-all-plus",
+      "brand": "KB국민",
+      "name": "KB국민 WE:SH All+ 카드",
+      "short": "WE:SH All+",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내 가맹점 1% 할인 · 해외 가맹점 2% 할인 · 자동납부 최대 50% 할인 · 40만원 이상",
+      "keywords": [
+        "WE:SH All+",
+        "위시 올플러스",
+        "WE:SH All"
+      ],
+      "exclusions": [
+        "할인받은 이용금액 전체",
+        "무이자할부 이용금액",
+        "단기·장기카드대출(현금서비스·카드론)",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·각종 세금·공과금",
+        "초·중·고 납입금·대학등록금",
+        "4대보험료·수수료·이자·연회비",
+        "교통요금·취소금액"
+      ]
+    },
+    {
+      "id": "kb-goodday",
+      "brand": "KB국민",
+      "name": "KB국민 굿데이카드",
+      "short": "굿데이",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "gasoline",
+        "perL": 60
+      },
+      "note": "주유 60원/L 할인 · 통신요금 10% 할인 · 커피 10% 할인 · 30만원 이상",
+      "keywords": [
+        "굿데이",
+        "Good Day",
+        "굿데이카드"
+      ],
+      "exclusions": [
+        "할인받은 이용금액 전체",
+        "무이자할부 이용금액",
+        "단기·장기카드대출(현금서비스·카드론)",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·각종 세금·공과금",
+        "초·중·고 납입금·대학등록금",
+        "4대보험료·수수료·이자·연회비",
+        "교통요금·취소금액"
+      ]
+    },
+    {
+      "id": "kb-coupang-wow",
+      "brand": "KB국민",
+      "name": "KB국민 쿠팡 와우카드",
+      "short": "쿠팡 와우",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "쿠팡 월 최대 3.5만원·쿠팡 밖 월 최대 4만원 쿠팡캐시 적립(~27.4.30) · 전월실적 조건 없음",
+      "keywords": [
+        "쿠팡 와우",
+        "와우카드",
+        "쿠팡"
+      ],
+      "exclusions": [
+        "할인받은 이용금액 전체",
+        "무이자할부 이용금액",
+        "단기·장기카드대출(현금서비스·카드론)",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·각종 세금·공과금",
+        "초·중·고 납입금·대학등록금",
+        "4대보험료·수수료·이자·연회비",
+        "교통요금·취소금액"
+      ]
+    },
+    {
+      "id": "kb-chk-nori2-kbpay",
+      "brand": "KB국민",
+      "name": "KB국민 노리2 체크카드(KB Pay)",
+      "short": "노리2 KB Pay",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 200000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "커피, 모바일, 문화 10% 할인 · 뷰티, 편의점 5% 할인 · KB Pay 2% 추가 할인 · 20만원 이상",
+      "keywords": [
+        "노리2",
+        "노리2 체크",
+        "KB Pay"
+      ],
+      "exclusions": [
+        "할인받은 이용금액 전체",
+        "무이자할부 이용금액",
+        "단기·장기카드대출(현금서비스·카드론)",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·각종 세금·공과금",
+        "초·중·고 납입금·대학등록금",
+        "4대보험료·수수료·이자·연회비",
+        "교통요금·취소금액"
+      ]
+    },
+    {
+      "id": "kb-chk-nori2-global",
+      "brand": "KB국민",
+      "name": "KB국민 노리2 체크카드(Global)",
+      "short": "노리2 Global",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 200000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "커피,모바일,문화 10% 할인 · 해외 가맹점 2% 할인 · 공항라운지 연 1회 이용권 · 20만원 이상",
+      "keywords": [
+        "노리2 Global",
+        "노리2 해외",
+        "노리2"
+      ],
+      "exclusions": [
+        "할인받은 이용금액 전체",
+        "무이자할부 이용금액",
+        "단기·장기카드대출(현금서비스·카드론)",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·각종 세금·공과금",
+        "초·중·고 납입금·대학등록금",
+        "4대보험료·수수료·이자·연회비",
+        "교통요금·취소금액"
+      ]
+    },
+    {
+      "id": "kb-chk-nori2-play",
+      "brand": "KB국민",
+      "name": "KB국민 노리2 체크카드(Play)",
+      "short": "노리2 Play",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 200000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "커피·모바일·문화 10% 할인 · 뷰티·편의점 5% 할인 · 에버랜드·롯데월드 15,000원 할인 · 20만원 이상",
+      "keywords": [
+        "노리2 Play",
+        "노리2 놀이",
+        "노리2"
+      ],
+      "exclusions": [
+        "할인받은 이용금액 전체",
+        "무이자할부 이용금액",
+        "단기·장기카드대출(현금서비스·카드론)",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·각종 세금·공과금",
+        "초·중·고 납입금·대학등록금",
+        "4대보험료·수수료·이자·연회비",
+        "교통요금·취소금액"
+      ]
+    },
+    {
+      "id": "kb-chk-tosimi-checkcheck",
+      "brand": "KB국민",
+      "name": "KB국민 토심이 첵첵 체크카드",
+      "short": "토심이 첵첵",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "대중교통 최대 4천원 할인 · 온라인간편결제 최대 4천원 할인 · 스타벅스 최대 4천원 할인 · 30만원 이상",
+      "keywords": [
+        "토심이",
+        "첵첵",
+        "토심이 체크"
+      ],
+      "exclusions": [
+        "할인받은 이용금액 전체",
+        "무이자할부 이용금액",
+        "단기·장기카드대출(현금서비스·카드론)",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·각종 세금·공과금",
+        "초·중·고 납입금·대학등록금",
+        "4대보험료·수수료·이자·연회비",
+        "교통요금·취소금액"
+      ]
+    },
+    {
+      "id": "kb-heritage-smart-koreanair",
+      "brand": "KB국민",
+      "name": "KB국민 HERITAGE Smart [대한항공 마일리지형]",
+      "short": "HERITAGE Smart",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "할인 쿠폰 3가지 택1 · 국내외가맹점 1천원당 1~2마일리지 적립 · 국내가맹점 KB Pay 2천원당 1마일리지 적립 · 50만원 이상",
+      "keywords": [
+        "HERITAGE",
+        "헤리티지",
+        "대한항공"
+      ],
+      "exclusions": [
+        "할인받은 이용금액 전체",
+        "무이자할부 이용금액",
+        "단기·장기카드대출(현금서비스·카드론)",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·각종 세금·공과금",
+        "초·중·고 납입금·대학등록금",
+        "4대보험료·수수료·이자·연회비",
+        "교통요금·취소금액"
+      ]
+    },
+    {
+      "id": "kb-chungchun-toktok",
+      "brand": "KB국민",
+      "name": "KB국민 청춘대로 톡톡카드",
+      "short": "청춘대로 톡톡",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "스타벅스 50% 할인 · 버거/패스트푸드 20% 할인 · 간편결제Pay 10% 할인 · 30만원 이상",
+      "keywords": [
+        "청춘대로",
+        "톡톡카드",
+        "청춘대로 톡톡"
+      ],
+      "exclusions": [
+        "할인받은 이용금액 전체",
+        "무이자할부 이용금액",
+        "단기·장기카드대출(현금서비스·카드론)",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·각종 세금·공과금",
+        "초·중·고 납입금·대학등록금",
+        "4대보험료·수수료·이자·연회비",
+        "교통요금·취소금액"
+      ]
+    },
+    {
+      "id": "kb-lguplus-simplelight",
+      "brand": "KB국민",
+      "name": "KB국민 LG U+ 심플라이트 카드",
+      "short": "LG U+ 심플라이트",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 12000
+        },
+        {
+          "amt": 700000,
+          "benefit": 17000
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "LG U+ 통신료 자동이체 할인 · 전월 30만 이상 월 12,000원 / 70만 이상 월 17,000원",
+      "keywords": [
+        "LGU+",
+        "LG U+ 심플라이트",
+        "심플라이트"
+      ],
+      "exclusions": [
+        "할인받은 이용금액 전체",
+        "무이자할부 이용금액",
+        "단기·장기카드대출(현금서비스·카드론)",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·각종 세금·공과금",
+        "초·중·고 납입금·대학등록금",
+        "4대보험료·수수료·이자·연회비",
+        "교통요금·취소금액"
+      ],
       "recommend": {
-        "match": "Deep Dream",
-        "tags": "커피 20% · 교통 10%",
-        "fee": "연회비 18,000원",
+        "match": "LG U+",
+        "tags": "통신비 월 12,000~17,000원 할인",
+        "fee": "연회비 15,000원",
         "require": 300000,
-        "cap": 20000,
-        "rates": { "cafe": 0.2, "move": 0.1, "food": 0.05 }
+        "cap": 17000,
+        "rates": {}
       }
+    },
+    {
+      "id": "kb-tantan-ohshopping-titanium",
+      "brand": "KB국민",
+      "name": "KB국민 탄탄대로 올쇼핑 티타늄카드",
+      "short": "탄탄대로 올쇼핑T",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "gasoline",
+        "perL": 100
+      },
+      "note": "대형마트·홈쇼핑·온라인몰·통신·아파트관리비·도시가스 10%, 편의점·커피 5%, 주유 100원/L (단종)",
+      "keywords": [
+        "탄탄대로",
+        "올쇼핑",
+        "탄탄대로 올쇼핑"
+      ],
+      "exclusions": [
+        "할인받은 이용금액 전체",
+        "무이자할부 이용금액",
+        "단기·장기카드대출(현금서비스·카드론)",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·각종 세금·공과금",
+        "초·중·고 납입금·대학등록금",
+        "4대보험료·수수료·이자·연회비",
+        "교통요금·취소금액"
+      ]
     },
     {
       "id": "samsung-taptap-o",
@@ -60,81 +954,386 @@
       "name": "삼성카드 taptap O",
       "short": "taptap O",
       "cancelRule": "cancelMonth",
-      "tiers": [{ "amt": 300000, "benefit": 0 }],
-      "fuel": { "grade": "gasoline", "perL": 60 },
-      "note": "주유·통신·대중교통 10% 할인 (전월 30만원 이상)",
-      "keywords": ["taptap O", "탭탭"]
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "스타벅스 50% · 대중교통·택시 10% · 통신 10% · CGV·롯데시네마 5,000원 할인 · 해외 1.3% 적립 (전월 30만원 이상)",
+      "keywords": [
+        "taptap O",
+        "탭탭 O",
+        "taptap"
+      ],
+      "exclusions": [
+        "세금·공과금(국세·지방세·전기·가스·수도)",
+        "아파트관리비",
+        "대학·대학원 등록금·스쿨뱅킹",
+        "무이자할부",
+        "기프트·선불카드 구매·충전",
+        "카드대출·수수료·이자·연회비",
+        "상품권 구매",
+        "거래 취소금액"
+      ]
     },
     {
-      "id": "lotte-loca-likit-12",
-      "brand": "롯데카드",
-      "name": "롯데카드 LOCA LIKIT 1.2",
-      "short": "LOCA LIKIT",
+      "id": "samsung-taptap-s",
+      "brand": "삼성카드",
+      "name": "삼성카드 taptap S",
+      "short": "taptap S",
       "cancelRule": "cancelMonth",
-      "tiers": [{ "amt": 300000, "benefit": 0 }],
-      "fuel": { "grade": "gasoline", "perL": 60 },
-      "note": "온라인 쇼핑 10% · 주유 리터당 60원 할인",
-      "keywords": ["LOCA LIKIT", "로카라이킷"],
-      "recommend": {
-        "match": "LOCA LIKIT",
-        "tags": "커피·편의점 15% · 쇼핑 7%",
-        "fee": "연회비 12,000원",
-        "require": 300000,
-        "cap": 25000,
-        "rates": { "cafe": 0.15, "shop": 0.07, "food": 0.05 }
-      }
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내외가맹점 1% 적립 · 주유소 2,000원 할인 · 영화관 5,000원 할인 · 50만원 이상",
+      "keywords": [
+        "taptap S",
+        "탭탭 S"
+      ],
+      "exclusions": [
+        "세금·공과금(국세·지방세·전기·가스·수도)",
+        "아파트관리비",
+        "대학·대학원 등록금·스쿨뱅킹",
+        "무이자할부",
+        "기프트·선불카드 구매·충전",
+        "카드대출·수수료·이자·연회비",
+        "상품권 구매",
+        "거래 취소금액"
+      ]
     },
     {
-      "id": "hana-wonder",
-      "brand": "하나카드",
-      "name": "하나카드 원더카드",
-      "short": "원더카드",
+      "id": "samsung-id-on",
+      "brand": "삼성카드",
+      "name": "삼성 iD ON 카드",
+      "short": "iD ON",
       "cancelRule": "cancelMonth",
-      "tiers": [{ "amt": 300000, "benefit": 0 }],
-      "fuel": { "grade": "none", "perL": 0 },
-      "note": "간편결제 10% 할인 (전월 30만원 이상)",
-      "keywords": ["원더카드", "WONDER"]
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "많이쓰는 영역 자동맞춤 30% 할인 · 교통/이동통신/스트리밍 10% 할인 · 온라인간편결제/해외 3%·1% 할인 · 30만원 이상",
+      "keywords": [
+        "iD ON",
+        "아이디온",
+        "삼성 iD ON"
+      ],
+      "exclusions": [
+        "세금·공과금(국세·지방세·전기·가스·수도)",
+        "아파트관리비",
+        "대학·대학원 등록금·스쿨뱅킹",
+        "무이자할부",
+        "기프트·선불카드 구매·충전",
+        "카드대출·수수료·이자·연회비",
+        "상품권 구매",
+        "거래 취소금액"
+      ]
     },
     {
-      "id": "woori-card-every-1",
-      "brand": "우리카드",
-      "name": "우리카드 카드의정석 EVERY 1",
-      "short": "EVERY 1",
+      "id": "samsung-id-select-all",
+      "brand": "삼성카드",
+      "name": "삼성 iD SELECT ALL 카드",
+      "short": "iD SELECT ALL",
       "cancelRule": "cancelMonth",
-      "tiers": [{ "amt": 300000, "benefit": 0 }],
-      "fuel": { "grade": "none", "perL": 0 },
-      "note": "국내외 결제 1% 적립 (전월 30만원 이상)",
-      "keywords": ["EVERY 1", "카드의정석"]
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "선택 옵션에 따른 할인 혜택 (택 1) · 생활 편의 영역 5% 할인 · 디지털콘텐츠/멤버십 50% 할인 · 40만원 이상",
+      "keywords": [
+        "iD SELECT ALL",
+        "SELECT ALL",
+        "iD 셀렉트"
+      ],
+      "exclusions": [
+        "세금·공과금(국세·지방세·전기·가스·수도)",
+        "아파트관리비",
+        "대학·대학원 등록금·스쿨뱅킹",
+        "무이자할부",
+        "기프트·선불카드 구매·충전",
+        "카드대출·수수료·이자·연회비",
+        "상품권 구매",
+        "거래 취소금액"
+      ]
     },
     {
-      "id": "nh-flex",
-      "brand": "NH농협",
-      "name": "NH농협 올바른 FLEX",
-      "short": "올바른 FLEX",
+      "id": "samsung-id-select-on",
+      "brand": "삼성카드",
+      "name": "삼성 iD SELECT ON 카드",
+      "short": "iD SELECT ON",
       "cancelRule": "cancelMonth",
-      "tiers": [{ "amt": 300000, "benefit": 0 }],
-      "fuel": { "grade": "none", "perL": 0 },
-      "note": "생활 영역 맞춤 할인 (전월 30만원 이상)",
-      "keywords": ["올바른 FLEX", "올바른"],
-      "recommend": {
-        "match": "올바른 FLEX",
-        "tags": "주유·마트·외식 10%",
-        "fee": "연회비 12,000원",
-        "require": 300000,
-        "cap": 20000,
-        "rates": { "fuel": 0.1, "mart": 0.1, "food": 0.1 }
-      }
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "음식점 또는 온라인몰 금/토/일 10% 할인 · 생활 편의 영역 5% 할인 · 인앱 결제/디지털콘텐츠 50% 할인 · 30만원 이상",
+      "keywords": [
+        "iD SELECT ON",
+        "SELECT ON"
+      ],
+      "exclusions": [
+        "세금·공과금(국세·지방세·전기·가스·수도)",
+        "아파트관리비",
+        "대학·대학원 등록금·스쿨뱅킹",
+        "무이자할부",
+        "기프트·선불카드 구매·충전",
+        "카드대출·수수료·이자·연회비",
+        "상품권 구매",
+        "거래 취소금액"
+      ]
     },
     {
-      "id": "shinhan-mr-life",
-      "brand": "신한카드",
-      "name": "신한카드 Mr.Life",
-      "short": "Mr.Life",
+      "id": "samsung-id-move",
+      "brand": "삼성카드",
+      "name": "삼성 iD MOVE 카드",
+      "short": "iD MOVE",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "대중교통·택시 10% 할인 · 이동통신 10% 할인 · 커피전문점 10% 할인 · 40만원 이상",
+      "keywords": [
+        "iD MOVE",
+        "아이디 무브"
+      ],
+      "exclusions": [
+        "세금·공과금(국세·지방세·전기·가스·수도)",
+        "아파트관리비",
+        "대학·대학원 등록금·스쿨뱅킹",
+        "무이자할부",
+        "기프트·선불카드 구매·충전",
+        "카드대출·수수료·이자·연회비",
+        "상품권 구매",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "samsung-id-simple",
+      "brand": "삼성카드",
+      "name": "삼성 iD SIMPLE 카드",
+      "short": "iD SIMPLE",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내 외 가맹점 0.7%·1% 할인 · 온라인쇼핑몰 멤버십 50% 할인 · 영화 3,000원 할인 · 전월실적 없음",
+      "keywords": [
+        "iD SIMPLE",
+        "아이디 심플"
+      ],
+      "exclusions": [
+        "세금·공과금(국세·지방세·전기·가스·수도)",
+        "아파트관리비",
+        "대학·대학원 등록금·스쿨뱅킹",
+        "무이자할부",
+        "기프트·선불카드 구매·충전",
+        "카드대출·수수료·이자·연회비",
+        "상품권 구매",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "samsung-id-global",
+      "brand": "삼성카드",
+      "name": "삼성 iD GLOBAL 카드",
+      "short": "iD GLOBAL",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "해외 이용 2% 할인 · 공항라운지 연 2회 무료 이용 · 디지털콘텐츠 50% 할인 · 50만원 이상",
+      "keywords": [
+        "iD GLOBAL",
+        "아이디 글로벌",
+        "해외"
+      ],
+      "exclusions": [
+        "세금·공과금(국세·지방세·전기·가스·수도)",
+        "아파트관리비",
+        "대학·대학원 등록금·스쿨뱅킹",
+        "무이자할부",
+        "기프트·선불카드 구매·충전",
+        "카드대출·수수료·이자·연회비",
+        "상품권 구매",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "monimo-pay",
+      "brand": "삼성카드",
+      "name": "모니모페이카드",
+      "short": "모니모페이",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "모니모페이 간편결제 15%/10% 할인 · 디지털콘텐츠/멤버십 50% 할인 · 국내 온라인 가맹점 2~3개월 무이자할부 · 30만원 이상",
+      "keywords": [
+        "모니모",
+        "모니모페이",
+        "모니모 카드"
+      ],
+      "exclusions": [
+        "세금·공과금(국세·지방세·전기·가스·수도)",
+        "아파트관리비",
+        "대학·대학원 등록금·스쿨뱅킹",
+        "무이자할부",
+        "기프트·선불카드 구매·충전",
+        "카드대출·수수료·이자·연회비",
+        "상품권 구매",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "naverpay-taptap",
+      "brand": "삼성카드",
+      "name": "네이버페이 taptap",
+      "short": "네이버페이 taptap",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "네이버페이 10% 적립 · 커피전문점 5% 적립 · 전가맹점 0.5% 적립 · 30만원 이상",
+      "keywords": [
+        "네이버페이 taptap",
+        "네이버페이 탭탭",
+        "네이버페이"
+      ],
+      "exclusions": [
+        "세금·공과금(국세·지방세·전기·가스·수도)",
+        "아파트관리비",
+        "대학·대학원 등록금·스쿨뱅킹",
+        "무이자할부",
+        "기프트·선불카드 구매·충전",
+        "카드대출·수수료·이자·연회비",
+        "상품권 구매",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "samsung-kpass",
+      "brand": "삼성카드",
+      "name": "K-패스 삼성카드",
+      "short": "K-패스 삼성",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "대중교통 10% 할인 · 커피전문점 20% 할인 · 디지털콘텐츠/멤버십 20% 할인 · 40만원 이상",
+      "keywords": [
+        "K-패스",
+        "K패스 삼성",
+        "삼성 K-패스"
+      ],
+      "exclusions": [
+        "세금·공과금(국세·지방세·전기·가스·수도)",
+        "아파트관리비",
+        "대학·대학원 등록금·스쿨뱅킹",
+        "무이자할부",
+        "기프트·선불카드 구매·충전",
+        "카드대출·수수료·이자·연회비",
+        "상품권 구매",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "hyundai-m",
+      "brand": "현대카드",
+      "name": "현대카드M",
+      "short": "현대 M",
       "cancelRule": "approvalMonth",
-      "tiers": [{ "amt": 300000, "benefit": 0 }],
-      "fuel": { "grade": "none", "perL": 0 },
-      "note": "공과금·통신 10% 할인 (전월 30만원 이상)",
-      "keywords": ["Mr.Life", "미스터라이프"]
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내외 가맹점 1.5% 적립 · 온라인몰・일반음식점 5% 적립 · 해외 가맹점 5% 적립 · 50만원 이상",
+      "keywords": [
+        "현대카드M",
+        "M포인트",
+        "현대 M"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
     },
     {
       "id": "hyundai-m-boost",
@@ -142,80 +1341,898 @@
       "name": "현대카드 M BOOST",
       "short": "M BOOST",
       "cancelRule": "approvalMonth",
-      "tiers": [{ "amt": 300000, "benefit": 0 }],
-      "fuel": { "grade": "gasoline", "perL": 40 },
-      "note": "주유·마트·통신 5% M포인트 적립",
-      "keywords": ["M BOOST", "엠부스트"]
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "업종별 0.5~3% 기본적립 · 온라인 간편결제 5% 적립 · 해외가맹점 5% 적립 · 50만원 이상",
+      "keywords": [
+        "M BOOST",
+        "엠부스트"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
     },
     {
-      "id": "samsung-id-on",
-      "brand": "삼성카드",
-      "name": "삼성카드 iD ON",
-      "short": "iD ON",
-      "cancelRule": "cancelMonth",
-      "tiers": [{ "amt": 300000, "benefit": 0 }],
-      "fuel": { "grade": "none", "perL": 0 },
-      "note": "배달앱 30% · 온라인쇼핑 10% 할인",
-      "keywords": ["iD ON", "아이디온"],
-      "exclusions": ["교통·통신·온라인간편결제 할인 건"],
-      "recommend": {
-        "match": "iD ON",
-        "tags": "배달앱 30% · 온라인쇼핑 10%",
-        "fee": "연회비 15,000원",
-        "require": 300000,
-        "cap": 30000,
-        "rates": { "food": 0.3, "shop": 0.1 }
-      }
-    },
-    {
-      "id": "kb-my-wesh",
-      "brand": "KB국민",
-      "name": "KB국민 My WE:SH",
-      "short": "My WE:SH",
-      "cancelRule": "cancelMonth",
-      "tiers": [{ "amt": 400000, "benefit": 0 }],
-      "fuel": { "grade": "none", "perL": 0 },
-      "note": "마트·커피·외식 10% 할인",
-      "keywords": ["My WE:SH", "마이위시"],
-      "exclusions": ["할인받은 결제 건"],
-      "recommend": {
-        "match": "My WE:SH",
-        "tags": "마트·커피·외식 10%",
-        "fee": "연회비 15,000원",
-        "require": 400000,
-        "cap": 20000,
-        "rates": { "mart": 0.1, "cafe": 0.1, "food": 0.05 }
-      }
-    },
-    {
-      "id": "hyundai-m",
+      "id": "hyundai-m-ed2",
       "brand": "현대카드",
-      "name": "현대카드 M",
-      "short": "현대 M",
+      "name": "현대카드M-경차전용카드 Edition2 (유류세환급)",
+      "short": "경차전용 Ed2",
       "cancelRule": "approvalMonth",
-      "tiers": [{ "amt": 300000, "benefit": 0 }],
-      "fuel": { "grade": "gasoline", "perL": 150 },
-      "note": "주유 리터당 150원 · 마트 5% 적립",
-      "keywords": ["현대카드M", "M포인트"],
-      "recommend": {
-        "match": "현대카드M",
-        "tags": "주유 리터당 150원 · 마트 5%",
-        "fee": "연회비 10,000원",
-        "require": 300000,
-        "cap": 30000,
-        "rates": { "fuel": 0.1, "mart": 0.05, "cafe": 0.05 }
-      }
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "gasoline",
+        "perL": 150
+      },
+      "note": "SK에너지·HD현대오일뱅크 주유 리터당 150원 할인(월 2만원 한도) · 국내 0.2% M포인트 · 경차 유류세 환급 (전월 30만원 이상)",
+      "keywords": [
+        "경차전용",
+        "유류세환급",
+        "현대카드M 경차"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
+    },
+    {
+      "id": "hyundai-zero-ed3-discount",
+      "brand": "현대카드",
+      "name": "현대카드ZERO Edition3(할인형)",
+      "short": "ZERO Ed3 할인",
+      "cancelRule": "approvalMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내외 가맹점 0.8% 할인 · 전월실적 없음",
+      "keywords": [
+        "ZERO Edition3",
+        "제로 할인형",
+        "현대 ZERO"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
+    },
+    {
+      "id": "hyundai-zero-ed3-point",
+      "brand": "현대카드",
+      "name": "현대카드ZERO Edition3(포인트형)",
+      "short": "ZERO Ed3 포인트",
+      "cancelRule": "approvalMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내외 가맹점 1.2% 적립 · 전월실적 없음",
+      "keywords": [
+        "ZERO Edition3",
+        "제로 포인트형",
+        "현대 ZERO"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
+    },
+    {
+      "id": "hyundai-zero-ed2-discount",
+      "brand": "현대카드",
+      "name": "현대카드ZERO Edition2(할인형)",
+      "short": "ZERO Ed2 할인",
+      "cancelRule": "approvalMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "모든가맹점 0.7% 할인 · 생활필수영역 1.5% 할인 · 전월실적 없음 (단종)",
+      "keywords": [
+        "ZERO Edition2",
+        "제로 할인형",
+        "현대 ZERO"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
+    },
+    {
+      "id": "hyundai-zero-ed2-point",
+      "brand": "현대카드",
+      "name": "현대카드ZERO Edition2(포인트형)",
+      "short": "ZERO Ed2 포인트",
+      "cancelRule": "approvalMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내외 가맹점 1% 기본적립 · 생활필수영역 2.5% 적립 · 전월실적 없음 (단종)",
+      "keywords": [
+        "ZERO Edition2",
+        "제로 포인트형",
+        "현대 ZERO"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
+    },
+    {
+      "id": "hyundai-z-family",
+      "brand": "현대카드",
+      "name": "현대카드Z family",
+      "short": "Z family",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        },
+        {
+          "amt": 800000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "gasoline",
+        "perL": 100
+      },
+      "note": "온라인쇼핑 10% 할인 · 배달앱 10% 할인 · 주유소 100원/L 할인 · 40만원 이상 (단종)",
+      "keywords": [
+        "Z family",
+        "제트 패밀리"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
+    },
+    {
+      "id": "hyundai-z-work",
+      "brand": "현대카드",
+      "name": "현대카드Z work",
+      "short": "Z work",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        },
+        {
+          "amt": 800000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "커피전문점 50% 할인 · 편의점 10% 할인 · 온라인 간편결제 10% 할인 · 40만원 이상 (단종)",
+      "keywords": [
+        "Z work",
+        "제트 워크"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
+    },
+    {
+      "id": "hyundai-z-family-ed2",
+      "brand": "현대카드",
+      "name": "현대카드Z family Edition2",
+      "short": "Z family Ed2",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "온라인쇼핑 10% 할인 · 병원/약국 10% 할인 · 생활요금 10% 할인 · 50만원 이상",
+      "keywords": [
+        "Z family Edition2",
+        "제트 패밀리"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
+    },
+    {
+      "id": "hyundai-z-play",
+      "brand": "현대카드",
+      "name": "현대카드Z play",
+      "short": "Z play",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "디지털콘텐츠 10% 할인 · 일반음식점 10% 할인 · 영화 10% 할인 · 50만원 이상",
+      "keywords": [
+        "Z play",
+        "제트 플레이"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
+    },
+    {
+      "id": "hyundai-z-everyday",
+      "brand": "현대카드",
+      "name": "현대카드Z everyday",
+      "short": "Z everyday",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "이동통신 요금, 대중교통, 온라인몰 5% 청구 할인 · 커피전문점, 편의점, 배달 앱 5% 청구 할인 · 음식점, 주유소, 대형마트 최대 10% 청구 할인 · 50만원 이상",
+      "keywords": [
+        "Z everyday",
+        "제트 에브리데이"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
+    },
+    {
+      "id": "hyundai-naver-ed2",
+      "brand": "현대카드",
+      "name": "네이버 현대카드 Edition2",
+      "short": "네이버 현대 Ed2",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "네이버 최대 7% 적립 · 그외 국내외 가맹점 0.7% 적립 · 50만원 이상 (단종)",
+      "keywords": [
+        "네이버 현대카드",
+        "네이버페이",
+        "Edition2"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
+    },
+    {
+      "id": "hyundai-naver-ed3",
+      "brand": "현대카드",
+      "name": "네이버 현대카드 Edition3",
+      "short": "네이버 현대 Ed3",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "네이버플러스 멤버십 최대 5% 네이버페이 포인트 적립 · 국내외 가맹점 0.5% 네이버페이 포인트 적립 · 40만원 이상",
+      "keywords": [
+        "네이버 현대카드",
+        "네이버페이",
+        "Edition3"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
+    },
+    {
+      "id": "hyundai-energy-plus",
+      "brand": "현대카드",
+      "name": "에너지플러스 현대카드",
+      "short": "에너지플러스",
+      "cancelRule": "approvalMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "GS칼텍스 반경 5km 최저가 주유 보장 · 에너지플러스 앱 '바로주유' 결제 시 추가 5% 청구 할인 · 주차·세차·정비 업종 5% 청구 할인 · 40만원 이상",
+      "keywords": [
+        "에너지플러스",
+        "주유",
+        "GS칼텍스"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·전기·도시가스",
+        "아파트 관리비",
+        "대학·대학원 등록금·학교납입금",
+        "상품권·선불카드 구매·충전",
+        "4대보험(건강·국민연금·고용·산재)",
+        "고속도로 통행료·후불하이패스",
+        "무이자할부·할인 서비스 이용금액",
+        "카드대출·연회비·수수료·이자"
+      ]
+    },
+    {
+      "id": "lotte-loca-365",
+      "brand": "롯데카드",
+      "name": "롯데카드 LOCA 365 카드",
+      "short": "LOCA 365",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "아파트관리비, 공과금 10% 할인 · 교통, 통신, 배달앱 10% 할인 · 스트리밍 1,500원 할인 · 50만원 이상",
+      "keywords": [
+        "LOCA 365",
+        "로카 365",
+        "365"
+      ],
+      "exclusions": [
+        "국세·지방세·도시가스·공과금",
+        "건강보험·국민연금·고용·산재보험",
+        "초·중·고 납입금·대학등록금",
+        "아파트관리비·공공임대료",
+        "기프트·선불카드 충전·구매",
+        "상품권·포인트 충전",
+        "무이자할부 이용금액",
+        "단기·장기카드대출·연회비·수수료"
+      ]
+    },
+    {
+      "id": "lotte-loca-likit-15",
+      "brand": "롯데카드",
+      "name": "롯데카드 LOCA LIKIT 1.5",
+      "short": "LOCA LIKIT 1.5",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내 가맹점 0.8% 할인 · 해외 가맹점 1.5% 할인 · 전월실적 없음",
+      "keywords": [
+        "LOCA LIKIT 1.5",
+        "로카 라이킷 1.5"
+      ],
+      "exclusions": [
+        "국세·지방세·도시가스·공과금",
+        "건강보험·국민연금·고용·산재보험",
+        "초·중·고 납입금·대학등록금",
+        "아파트관리비·공공임대료",
+        "기프트·선불카드 충전·구매",
+        "상품권·포인트 충전",
+        "무이자할부 이용금액",
+        "단기·장기카드대출·연회비·수수료"
+      ]
+    },
+    {
+      "id": "lotte-loca-likit-20",
+      "brand": "롯데카드",
+      "name": "롯데카드 LOCA LIKIT 2.0",
+      "short": "LOCA LIKIT 2.0",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내 가맹점 1.2% 할인 · 해외 가맹점 2.0% 할인 · 국내 가맹점 2~3개월 무이자 할부 · 전월실적 없음",
+      "keywords": [
+        "LOCA LIKIT 2.0",
+        "로카 라이킷 2.0"
+      ],
+      "exclusions": [
+        "국세·지방세·도시가스·공과금",
+        "건강보험·국민연금·고용·산재보험",
+        "초·중·고 납입금·대학등록금",
+        "아파트관리비·공공임대료",
+        "기프트·선불카드 충전·구매",
+        "상품권·포인트 충전",
+        "무이자할부 이용금액",
+        "단기·장기카드대출·연회비·수수료"
+      ]
+    },
+    {
+      "id": "lotte-loca-likit-12",
+      "brand": "롯데카드",
+      "name": "롯데카드 LOCA LIKIT 1.2",
+      "short": "LOCA LIKIT 1.2",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내외 가맹점 1.2% 할인 · 온라인 1.5% 할인 · 전월실적 없음",
+      "keywords": [
+        "LOCA LIKIT 1.2",
+        "로카 라이킷 1.2"
+      ],
+      "exclusions": [
+        "국세·지방세·도시가스·공과금",
+        "건강보험·국민연금·고용·산재보험",
+        "초·중·고 납입금·대학등록금",
+        "아파트관리비·공공임대료",
+        "기프트·선불카드 충전·구매",
+        "상품권·포인트 충전",
+        "무이자할부 이용금액",
+        "단기·장기카드대출·연회비·수수료"
+      ]
+    },
+    {
+      "id": "lotte-loca-likit-eat",
+      "brand": "롯데카드",
+      "name": "롯데카드 LOCA LIKIT Eat",
+      "short": "LOCA LIKIT Eat",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "음식점 60% 할인 · 배달앱 60% 할인 · 커피 60% 할인 · 40만원 이상",
+      "keywords": [
+        "LOCA LIKIT Eat",
+        "라이킷 잇"
+      ],
+      "exclusions": [
+        "국세·지방세·도시가스·공과금",
+        "건강보험·국민연금·고용·산재보험",
+        "초·중·고 납입금·대학등록금",
+        "아파트관리비·공공임대료",
+        "기프트·선불카드 충전·구매",
+        "상품권·포인트 충전",
+        "무이자할부 이용금액",
+        "단기·장기카드대출·연회비·수수료"
+      ]
+    },
+    {
+      "id": "lotte-loca-likit-play",
+      "brand": "롯데카드",
+      "name": "롯데카드 LOCA LIKIT Play",
+      "short": "LOCA LIKIT Play",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "주유소 60% 할인 · 영화 60% 할인 · 구독서비스 60% 할인 · 40만원 이상",
+      "keywords": [
+        "LOCA LIKIT Play",
+        "라이킷 플레이"
+      ],
+      "exclusions": [
+        "국세·지방세·도시가스·공과금",
+        "건강보험·국민연금·고용·산재보험",
+        "초·중·고 납입금·대학등록금",
+        "아파트관리비·공공임대료",
+        "기프트·선불카드 충전·구매",
+        "상품권·포인트 충전",
+        "무이자할부 이용금액",
+        "단기·장기카드대출·연회비·수수료"
+      ]
+    },
+    {
+      "id": "lotte-digiloca-london",
+      "brand": "롯데카드",
+      "name": "롯데카드 디지로카 London",
+      "short": "디지로카 London",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내·해외 최대 0.7% 할인 · 즉시결제 최대 1% 할인 · 추가수수료없이 나누어 납부 · 전월실적 없음",
+      "keywords": [
+        "디지로카",
+        "London",
+        "디지로카 런던"
+      ],
+      "exclusions": [
+        "국세·지방세·도시가스·공과금",
+        "건강보험·국민연금·고용·산재보험",
+        "초·중·고 납입금·대학등록금",
+        "아파트관리비·공공임대료",
+        "기프트·선불카드 충전·구매",
+        "상품권·포인트 충전",
+        "무이자할부 이용금액",
+        "단기·장기카드대출·연회비·수수료"
+      ]
+    },
+    {
+      "id": "lotte-digiloca-paris",
+      "brand": "롯데카드",
+      "name": "롯데카드 디지로카 Paris",
+      "short": "디지로카 Paris",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내·해외 0.7% 할인 · 온라인 쇼핑 최대 5% 할인 · 50만원 이상",
+      "keywords": [
+        "디지로카",
+        "Paris",
+        "디지로카 파리"
+      ],
+      "exclusions": [
+        "국세·지방세·도시가스·공과금",
+        "건강보험·국민연금·고용·산재보험",
+        "초·중·고 납입금·대학등록금",
+        "아파트관리비·공공임대료",
+        "기프트·선불카드 충전·구매",
+        "상품권·포인트 충전",
+        "무이자할부 이용금액",
+        "단기·장기카드대출·연회비·수수료"
+      ]
+    },
+    {
+      "id": "lotte-digiloca-lasvegas",
+      "brand": "롯데카드",
+      "name": "롯데카드 디지로카 Las Vegas",
+      "short": "디지로카 Las Vegas",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내외 가맹점 최대 2% 할인 · 국내 가맹점 2~3개월 무이자 · 전월실적 없음",
+      "keywords": [
+        "디지로카",
+        "Las Vegas",
+        "라스베가스"
+      ],
+      "exclusions": [
+        "국세·지방세·도시가스·공과금",
+        "건강보험·국민연금·고용·산재보험",
+        "초·중·고 납입금·대학등록금",
+        "아파트관리비·공공임대료",
+        "기프트·선불카드 충전·구매",
+        "상품권·포인트 충전",
+        "무이자할부 이용금액",
+        "단기·장기카드대출·연회비·수수료"
+      ]
+    },
+    {
+      "id": "lotte-kpass-enloca",
+      "brand": "롯데카드",
+      "name": "롯데카드 K-패스엔로카",
+      "short": "K-패스엔로카",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "대중교통 최대 15% 할인 · 커피 최대 15% 할인 · 스트리밍 최대 15% 할인 · 40만원 이상",
+      "keywords": [
+        "K-패스",
+        "K패스엔로카",
+        "엔로카"
+      ],
+      "exclusions": [
+        "국세·지방세·도시가스·공과금",
+        "건강보험·국민연금·고용·산재보험",
+        "초·중·고 납입금·대학등록금",
+        "아파트관리비·공공임대료",
+        "기프트·선불카드 충전·구매",
+        "상품권·포인트 충전",
+        "무이자할부 이용금액",
+        "단기·장기카드대출·연회비·수수료"
+      ]
+    },
+    {
+      "id": "hana-wonder-20-free",
+      "brand": "하나카드",
+      "name": "하나카드 원더카드 2.0 FREE",
+      "short": "원더 2.0 FREE",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내외가맹점 0.7% 할인 · 간편결제 1.2% 할인 · 쿠팡/마트/베이커리 2% 할인 · 전월실적 없음",
+      "keywords": [
+        "원더카드",
+        "WONDER",
+        "원더 2.0"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금(인터넷·앱 납부 포함)",
+        "국민연금·고용·산재·건강보험료",
+        "상품권·기프트카드 구매·충전",
+        "선불카드·선불전자지급수단 충전",
+        "수도요금·대학등록금·스쿨뱅킹",
+        "초·중·고 학교납입금·부동산임대료",
+        "무이자할부·부분무이자할부",
+        "승인취소·매입취소 결제건"
+      ]
+    },
+    {
+      "id": "hana-wonder-20-life",
+      "brand": "하나카드",
+      "name": "하나카드 원더카드 2.0 LIFE",
+      "short": "원더 2.0 LIFE",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "넷플릭스・디즈니플러스 등 40% 청구할인 · 아파트관리비・전기세・가스비 10% 청구할인 · 영역별 월 최대 할인한도 15,000원 · 40만원 이상",
+      "keywords": [
+        "원더카드",
+        "WONDER",
+        "원더 LIFE"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금(인터넷·앱 납부 포함)",
+        "국민연금·고용·산재·건강보험료",
+        "상품권·기프트카드 구매·충전",
+        "선불카드·선불전자지급수단 충전",
+        "수도요금·대학등록금·스쿨뱅킹",
+        "초·중·고 학교납입금·부동산임대료",
+        "무이자할부·부분무이자할부",
+        "승인취소·매입취소 결제건"
+      ]
+    },
+    {
+      "id": "hana-wonder-20-daily",
+      "brand": "하나카드",
+      "name": "하나카드 원더카드 2.0 DAILY",
+      "short": "원더 2.0 DAILY",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "영상 스트리밍 40% 청구할인 · 하나페이 맛집 10% 청구할인 · 영역별 월 최대 할인한도 15,000원 · 40만원 이상",
+      "keywords": [
+        "원더카드",
+        "WONDER",
+        "원더 DAILY"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금(인터넷·앱 납부 포함)",
+        "국민연금·고용·산재·건강보험료",
+        "상품권·기프트카드 구매·충전",
+        "선불카드·선불전자지급수단 충전",
+        "수도요금·대학등록금·스쿨뱅킹",
+        "초·중·고 학교납입금·부동산임대료",
+        "무이자할부·부분무이자할부",
+        "승인취소·매입취소 결제건"
+      ]
+    },
+    {
+      "id": "hana-wonder-20-t",
+      "brand": "하나카드",
+      "name": "하나카드 원더카드 2.0 T",
+      "short": "원더 2.0 T",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "SK텔레콤/T우주 20% 하나머니 적립 · T멤버십 바코드 결제 20% 하나머니 적립 · 영역별 월 최대 적립한도 15,000원 · 40만원 이상",
+      "keywords": [
+        "원더카드",
+        "WONDER",
+        "원더 T"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금(인터넷·앱 납부 포함)",
+        "국민연금·고용·산재·건강보험료",
+        "상품권·기프트카드 구매·충전",
+        "선불카드·선불전자지급수단 충전",
+        "수도요금·대학등록금·스쿨뱅킹",
+        "초·중·고 학교납입금·부동산임대료",
+        "무이자할부·부분무이자할부",
+        "승인취소·매입취소 결제건"
+      ]
     },
     {
       "id": "hana-travelog",
       "brand": "하나카드",
-      "name": "하나카드 트래블로그",
+      "name": "하나카드 트래블로그 체크카드",
       "short": "트래블로그",
       "cancelRule": "cancelMonth",
       "tiers": [],
-      "fuel": { "grade": "none", "perL": 0 },
-      "note": "해외 결제·환전 수수료 무료",
-      "keywords": ["트래블로그", "TRAVELOG"],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "해외 가맹점 이용 수수료 면제 · 해외 ATM 인출 수수료 면제 · 국내가맹점 0.3% 적립 · 전월실적 없음",
+      "keywords": [
+        "트래블로그",
+        "TRAVELOG",
+        "트래블로그 체크"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금(인터넷·앱 납부 포함)",
+        "국민연금·고용·산재·건강보험료",
+        "상품권·기프트카드 구매·충전",
+        "선불카드·선불전자지급수단 충전",
+        "수도요금·대학등록금·스쿨뱅킹",
+        "초·중·고 학교납입금·부동산임대료",
+        "무이자할부·부분무이자할부",
+        "승인취소·매입취소 결제건"
+      ],
       "recommend": {
         "match": "트래블로그",
         "tags": "해외 결제·환전 수수료 무료",
@@ -224,6 +2241,979 @@
         "cap": 0,
         "rates": {}
       }
+    },
+    {
+      "id": "hana-travelog-credit",
+      "brand": "하나카드",
+      "name": "하나카드 트래블로그 신용카드",
+      "short": "트래블로그 신용",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내외가맹점 1% 적립 · 해외 가맹점 3% 적립 (월 적립한도 5만 하나머니) · 항공/면세점/여행 3% 적립 (월 적립한도 5만 하나머니) · 전월실적 없음",
+      "keywords": [
+        "트래블로그",
+        "TRAVELOG",
+        "트래블로그 신용"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금(인터넷·앱 납부 포함)",
+        "국민연금·고용·산재·건강보험료",
+        "상품권·기프트카드 구매·충전",
+        "선불카드·선불전자지급수단 충전",
+        "수도요금·대학등록금·스쿨뱅킹",
+        "초·중·고 학교납입금·부동산임대료",
+        "무이자할부·부분무이자할부",
+        "승인취소·매입취소 결제건"
+      ]
+    },
+    {
+      "id": "hana-moving-allday",
+      "brand": "하나카드",
+      "name": "하나카드 MOVING카드 ALLDAY모드",
+      "short": "MOVING ALLDAY",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "3일 연속 이용시 1.0% ~ 2.0% 하나머니 적립 · 대중교통/택시 3.0% 하나머니 적립 · 쇼핑/딜리버리 2.0% 하나머니 적립 · 전월실적 없음",
+      "keywords": [
+        "MOVING",
+        "무빙카드",
+        "ALLDAY"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금(인터넷·앱 납부 포함)",
+        "국민연금·고용·산재·건강보험료",
+        "상품권·기프트카드 구매·충전",
+        "선불카드·선불전자지급수단 충전",
+        "수도요금·대학등록금·스쿨뱅킹",
+        "초·중·고 학교납입금·부동산임대료",
+        "무이자할부·부분무이자할부",
+        "승인취소·매입취소 결제건"
+      ]
+    },
+    {
+      "id": "hana-moving-life",
+      "brand": "하나카드",
+      "name": "하나카드 MOVING카드 LIFE모드",
+      "short": "MOVING LIFE",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "3일 연속 이용시 20% 하나머니 적립 · 의료/학원 10% 하나머니 적립 · 생활요금/주유 10% 하나머니 적립 · 50만원 이상",
+      "keywords": [
+        "MOVING",
+        "무빙카드",
+        "LIFE"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금(인터넷·앱 납부 포함)",
+        "국민연금·고용·산재·건강보험료",
+        "상품권·기프트카드 구매·충전",
+        "선불카드·선불전자지급수단 충전",
+        "수도요금·대학등록금·스쿨뱅킹",
+        "초·중·고 학교납입금·부동산임대료",
+        "무이자할부·부분무이자할부",
+        "승인취소·매입취소 결제건"
+      ]
+    },
+    {
+      "id": "hana-moving-play",
+      "brand": "하나카드",
+      "name": "하나카드 MOVING카드 PLAY모드",
+      "short": "MOVING PLAY",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "3일 연속 이용시 20%~60% 하나머니 적립 · 디지털 구독 30% 하나머니 적립 · 온라인쇼핑/딜리버리/패션 10% 하나머니 적립 · 50만원 이상",
+      "keywords": [
+        "MOVING",
+        "무빙카드",
+        "PLAY"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금(인터넷·앱 납부 포함)",
+        "국민연금·고용·산재·건강보험료",
+        "상품권·기프트카드 구매·충전",
+        "선불카드·선불전자지급수단 충전",
+        "수도요금·대학등록금·스쿨뱅킹",
+        "초·중·고 학교납입금·부동산임대료",
+        "무이자할부·부분무이자할부",
+        "승인취소·매입취소 결제건"
+      ]
+    },
+    {
+      "id": "hana-kpass-credit",
+      "brand": "하나카드",
+      "name": "K-패스 하나 신용카드",
+      "short": "K-패스 하나",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "대중교통 10% 청구할인 · 드럭스토어 10% 청구할인 · 커피 10% 청구할인 · 50만원 이상",
+      "keywords": [
+        "K-패스",
+        "K패스 하나",
+        "하나 K-패스"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금(인터넷·앱 납부 포함)",
+        "국민연금·고용·산재·건강보험료",
+        "상품권·기프트카드 구매·충전",
+        "선불카드·선불전자지급수단 충전",
+        "수도요금·대학등록금·스쿨뱅킹",
+        "초·중·고 학교납입금·부동산임대료",
+        "무이자할부·부분무이자할부",
+        "승인취소·매입취소 결제건"
+      ]
+    },
+    {
+      "id": "woori-every-1",
+      "brand": "우리카드",
+      "name": "우리카드 카드의정석 EVERY 1",
+      "short": "EVERY 1",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "실적 없이 국내외 1% 청구할인 · 전월 50만원 이상 시 추가할인 최대 2만원",
+      "keywords": [
+        "EVERY 1",
+        "카드의정석",
+        "에브리원"
+      ],
+      "exclusions": [
+        "무이자할부·부분무이자할부",
+        "아파트관리비·공공임대료·부동산임대료",
+        "초·중·고 납부금·대학(대학원)등록금",
+        "국세·지방세·관세·공공요금",
+        "상품권·선불카드·기프트카드 구매·충전",
+        "교통카드 구매·충전·시외·고속버스",
+        "신차구매·의약품 전용몰·제약회사",
+        "수수료·이자·연회비·카드대출·취소금액"
+      ]
+    },
+    {
+      "id": "woori-every-point",
+      "brand": "우리카드",
+      "name": "우리카드 카드의정석2 EVERY POINT",
+      "short": "EVERY POINT",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내외 가맹점 0.8% 적립 · 간편결제 2% 추가 적립 · 40만원 이상",
+      "keywords": [
+        "EVERY POINT",
+        "카드의정석2",
+        "에브리 포인트"
+      ],
+      "exclusions": [
+        "무이자할부·부분무이자할부",
+        "아파트관리비·공공임대료·부동산임대료",
+        "초·중·고 납부금·대학(대학원)등록금",
+        "국세·지방세·관세·공공요금",
+        "상품권·선불카드·기프트카드 구매·충전",
+        "교통카드 구매·충전·시외·고속버스",
+        "신차구매·의약품 전용몰·제약회사",
+        "수수료·이자·연회비·카드대출·취소금액"
+      ]
+    },
+    {
+      "id": "woori-every-discount",
+      "brand": "우리카드",
+      "name": "우리카드 카드의정석2 EVERY DISCOUNT",
+      "short": "EVERY DISCOUNT",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내외 가맹점 0.8% 청구할인 · 국내 온라인 간편결제 2% 청구할인 · 전월실적 없음",
+      "keywords": [
+        "EVERY DISCOUNT",
+        "카드의정석2",
+        "에브리 디스카운트"
+      ],
+      "exclusions": [
+        "무이자할부·부분무이자할부",
+        "아파트관리비·공공임대료·부동산임대료",
+        "초·중·고 납부금·대학(대학원)등록금",
+        "국세·지방세·관세·공공요금",
+        "상품권·선불카드·기프트카드 구매·충전",
+        "교통카드 구매·충전·시외·고속버스",
+        "신차구매·의약품 전용몰·제약회사",
+        "수수료·이자·연회비·카드대출·취소금액"
+      ]
+    },
+    {
+      "id": "woori-jeongseok-point",
+      "brand": "우리카드",
+      "name": "우리카드 카드의정석 POINT",
+      "short": "카드의정석 POINT",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "모든가맹점 0.8% 적립 · 교통,통신,전기차충전 5% 적립 · 간편결제 3% 추가적립 · 30만원 이상",
+      "keywords": [
+        "카드의정석",
+        "POINT",
+        "카드의정석 포인트"
+      ],
+      "exclusions": [
+        "무이자할부·부분무이자할부",
+        "아파트관리비·공공임대료·부동산임대료",
+        "초·중·고 납부금·대학(대학원)등록금",
+        "국세·지방세·관세·공공요금",
+        "상품권·선불카드·기프트카드 구매·충전",
+        "교통카드 구매·충전·시외·고속버스",
+        "신차구매·의약품 전용몰·제약회사",
+        "수수료·이자·연회비·카드대출·취소금액"
+      ]
+    },
+    {
+      "id": "woori-da-jeongseok",
+      "brand": "우리카드",
+      "name": "우리카드 DA@카드의정석",
+      "short": "DA@카드의정석",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "모든가맹점 0.8% 할인 · 생활업종 1.3% 할인 · 공항라운지 연 2회 무료(전월 30만원 이상 시)",
+      "keywords": [
+        "DA@카드의정석",
+        "카드의정석",
+        "디에이"
+      ],
+      "exclusions": [
+        "무이자할부·부분무이자할부",
+        "아파트관리비·공공임대료·부동산임대료",
+        "초·중·고 납부금·대학(대학원)등록금",
+        "국세·지방세·관세·공공요금",
+        "상품권·선불카드·기프트카드 구매·충전",
+        "교통카드 구매·충전·시외·고속버스",
+        "신차구매·의약품 전용몰·제약회사",
+        "수수료·이자·연회비·카드대출·취소금액"
+      ]
+    },
+    {
+      "id": "woori-d4-jeongseok",
+      "brand": "우리카드",
+      "name": "우리카드 D4@카드의정석",
+      "short": "D4@카드의정석",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "대중교통 33% 할인 · 커피 55% 할인 · 영화관 5,500원 할인 · 30만원 이상",
+      "keywords": [
+        "D4@카드의정석",
+        "카드의정석",
+        "D4"
+      ],
+      "exclusions": [
+        "무이자할부·부분무이자할부",
+        "아파트관리비·공공임대료·부동산임대료",
+        "초·중·고 납부금·대학(대학원)등록금",
+        "국세·지방세·관세·공공요금",
+        "상품권·선불카드·기프트카드 구매·충전",
+        "교통카드 구매·충전·시외·고속버스",
+        "신차구매·의약품 전용몰·제약회사",
+        "수수료·이자·연회비·카드대출·취소금액"
+      ]
+    },
+    {
+      "id": "woori-cookie-check",
+      "brand": "우리카드",
+      "name": "우리카드 카드의정석 COOKIE CHECK",
+      "short": "COOKIE CHECK",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 200000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "전세계 공항라운지 무료입장 서비스 · 해외가맹점 2~1% 캐시백 · 영화 5,000원 캐시백 · 20만원 이상",
+      "keywords": [
+        "COOKIE CHECK",
+        "쿠키체크",
+        "카드의정석"
+      ],
+      "exclusions": [
+        "무이자할부·부분무이자할부",
+        "아파트관리비·공공임대료·부동산임대료",
+        "초·중·고 납부금·대학(대학원)등록금",
+        "국세·지방세·관세·공공요금",
+        "상품권·선불카드·기프트카드 구매·충전",
+        "교통카드 구매·충전·시외·고속버스",
+        "신차구매·의약품 전용몰·제약회사",
+        "수수료·이자·연회비·카드대출·취소금액"
+      ]
+    },
+    {
+      "id": "woori-wibitravel-check",
+      "brand": "우리카드",
+      "name": "우리카드 위비트래블 체크카드",
+      "short": "위비트래블",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "해외 5% 캐시백 · 푸드 5% 캐시백 · 해외 가맹점 이용 수수료 면제 · 전월실적 없음",
+      "keywords": [
+        "위비트래블",
+        "위비트래블 체크",
+        "트래블"
+      ],
+      "exclusions": [
+        "무이자할부·부분무이자할부",
+        "아파트관리비·공공임대료·부동산임대료",
+        "초·중·고 납부금·대학(대학원)등록금",
+        "국세·지방세·관세·공공요금",
+        "상품권·선불카드·기프트카드 구매·충전",
+        "교통카드 구매·충전·시외·고속버스",
+        "신차구매·의약품 전용몰·제약회사",
+        "수수료·이자·연회비·카드대출·취소금액"
+      ]
+    },
+    {
+      "id": "woori-kpass-credit",
+      "brand": "우리카드",
+      "name": "우리카드 K-패스(신용)",
+      "short": "K-패스 우리",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "대중교통 10% 할인 · 자동결제업종 10% 할인 · 페이코포인트 1% 적립 · 30만원 이상",
+      "keywords": [
+        "K-패스",
+        "우리 K-패스",
+        "K패스"
+      ],
+      "exclusions": [
+        "무이자할부·부분무이자할부",
+        "아파트관리비·공공임대료·부동산임대료",
+        "초·중·고 납부금·대학(대학원)등록금",
+        "국세·지방세·관세·공공요금",
+        "상품권·선불카드·기프트카드 구매·충전",
+        "교통카드 구매·충전·시외·고속버스",
+        "신차구매·의약품 전용몰·제약회사",
+        "수수료·이자·연회비·카드대출·취소금액"
+      ]
+    },
+    {
+      "id": "nh-flex",
+      "brand": "NH농협",
+      "name": "NH농협 올바른 FLEX 카드",
+      "short": "올바른 FLEX",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "커피 50% 할인 · 스트리밍 20% 할인 · 영화 30% 할인 · 30만원 이상",
+      "keywords": [
+        "올바른 FLEX",
+        "올바른",
+        "FLEX"
+      ],
+      "exclusions": [
+        "대학(대학원)등록금·교육비",
+        "각종 세금·공과금·상하수도",
+        "국민건강·국민연금·고용·산재보험",
+        "아파트관리비·도시가스·전기요금",
+        "기프트·선불카드 구매·충전",
+        "상품권 구매(모바일상품권 포함)",
+        "단기·장기카드대출·수수료·연회비",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "nh-global-check",
+      "brand": "NH농협",
+      "name": "NH농협 올바른 GLOBAL 체크카드",
+      "short": "올바른 GLOBAL",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 200000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "해외구매시 2% 캐시백 · 국제공항라운지 무료 이용 · 10대업종 1.0~0.5% 캐시백 · 20만원 이상",
+      "keywords": [
+        "올바른 GLOBAL",
+        "올바른 글로벌",
+        "해외 체크"
+      ],
+      "exclusions": [
+        "대학(대학원)등록금·교육비",
+        "각종 세금·공과금·상하수도",
+        "국민건강·국민연금·고용·산재보험",
+        "아파트관리비·도시가스·전기요금",
+        "기프트·선불카드 구매·충전",
+        "상품권 구매(모바일상품권 포함)",
+        "단기·장기카드대출·수수료·연회비",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "nh-oil-pass",
+      "brand": "NH농협",
+      "name": "NH농협 올바른 OIL&PASS",
+      "short": "올바른 OIL&PASS",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "주유소 5% 할인 · 교통 7% 할인 · 커피전문점 2천원 할인 · 40만원 이상",
+      "keywords": [
+        "올바른 OIL&PASS",
+        "오일앤패스",
+        "주유"
+      ],
+      "exclusions": [
+        "대학(대학원)등록금·교육비",
+        "각종 세금·공과금·상하수도",
+        "국민건강·국민연금·고용·산재보험",
+        "아파트관리비·도시가스·전기요금",
+        "기프트·선불카드 구매·충전",
+        "상품권 구매(모바일상품권 포함)",
+        "단기·장기카드대출·수수료·연회비",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "nh-zgm-hometown",
+      "brand": "NH농협",
+      "name": "NH농협 zgm.고향으로 카드",
+      "short": "zgm 고향으로",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "NH포인트(지역) 최대 1.7% 적립 · NH포인트(평일) 0.7% 적립 · NH포인트(주말) 1.0% 적립 · 전월실적 없음",
+      "keywords": [
+        "zgm",
+        "고향으로",
+        "지그엠"
+      ],
+      "exclusions": [
+        "대학(대학원)등록금·교육비",
+        "각종 세금·공과금·상하수도",
+        "국민건강·국민연금·고용·산재보험",
+        "아파트관리비·도시가스·전기요금",
+        "기프트·선불카드 구매·충전",
+        "상품권 구매(모바일상품권 포함)",
+        "단기·장기카드대출·수수료·연회비",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "nh-zgm-vacation",
+      "brand": "NH농협",
+      "name": "NH농협 zgm.휴가중 카드",
+      "short": "zgm 휴가중",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "해외가맹점 최대 5% 적립 · 여행 20% 할인 · 항공권, 면세점 0.5% 추가적립 · 50만원 이상",
+      "keywords": [
+        "zgm",
+        "휴가중",
+        "지그엠"
+      ],
+      "exclusions": [
+        "대학(대학원)등록금·교육비",
+        "각종 세금·공과금·상하수도",
+        "국민건강·국민연금·고용·산재보험",
+        "아파트관리비·도시가스·전기요금",
+        "기프트·선불카드 구매·충전",
+        "상품권 구매(모바일상품권 포함)",
+        "단기·장기카드대출·수수료·연회비",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "nh-zgm-streaming",
+      "brand": "NH농협",
+      "name": "NH농협 zgm.streaming 카드",
+      "short": "zgm streaming",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "멤버십 이용요금 7천원 청구 할인 · 스트리밍 이용요금 50% 청구 할인 · 스타벅스 사이렌오더 50% 청구 할인 · 40만원 이상",
+      "keywords": [
+        "zgm",
+        "streaming",
+        "구독"
+      ],
+      "exclusions": [
+        "대학(대학원)등록금·교육비",
+        "각종 세금·공과금·상하수도",
+        "국민건강·국민연금·고용·산재보험",
+        "아파트관리비·도시가스·전기요금",
+        "기프트·선불카드 구매·충전",
+        "상품권 구매(모바일상품권 포함)",
+        "단기·장기카드대출·수수료·연회비",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "nh-kpass-credit",
+      "brand": "NH농협",
+      "name": "NH농협 K-패스카드(신용)",
+      "short": "K-패스 NH",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "대중교통 10% 청구할인 · 렌터카/카쉐어링 10% 청구할인 · 전기차 충전 10% 청구할인 · 40만원 이상",
+      "keywords": [
+        "K-패스",
+        "K패스",
+        "농협 K-패스"
+      ],
+      "exclusions": [
+        "대학(대학원)등록금·교육비",
+        "각종 세금·공과금·상하수도",
+        "국민건강·국민연금·고용·산재보험",
+        "아파트관리비·도시가스·전기요금",
+        "기프트·선불카드 구매·충전",
+        "상품권 구매(모바일상품권 포함)",
+        "단기·장기카드대출·수수료·연회비",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "nh-ryan-cheese-check",
+      "brand": "NH농협",
+      "name": "NH농협 라이언 치즈 체크카드",
+      "short": "라이언 치즈",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 200000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "커피 최대 1% 적립 · 대중교통 1.5% 적립 · 유튜브결제 5% 적립 · 20만원 이상",
+      "keywords": [
+        "라이언 치즈",
+        "치즈 체크",
+        "카카오프렌즈"
+      ],
+      "exclusions": [
+        "대학(대학원)등록금·교육비",
+        "각종 세금·공과금·상하수도",
+        "국민건강·국민연금·고용·산재보험",
+        "아파트관리비·도시가스·전기요금",
+        "기프트·선불카드 구매·충전",
+        "상품권 구매(모바일상품권 포함)",
+        "단기·장기카드대출·수수료·연회비",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "bc-paybook-money-check",
+      "brand": "BC바로",
+      "name": "BC 바로 페이북 머니 체크카드",
+      "short": "페이북 머니",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "전월실적 없이 최대 1만원 페이북 머니 적립 · 페이북 결제시 1% 페이북 머니 적립 · 일반가맹점 결제시 0.2% 페이북 머니 적립 · 전월실적 없음",
+      "keywords": [
+        "페이북 머니",
+        "페이북",
+        "paybook"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·연체료·각종 수수료·이자",
+        "제세공과금(세금·상하수도·전기·가스)",
+        "아파트관리비",
+        "초·중·고 납입금·대학등록금",
+        "기프트·선불카드 구매·충전",
+        "상품권 구매금액",
+        "4대보험·과태료·범칙금"
+      ]
+    },
+    {
+      "id": "bc-on-off",
+      "brand": "BC바로",
+      "name": "BC 바로 On&Off 카드",
+      "short": "On&Off",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "간편결제·온라인 10% 할인 · 대중교통·택시 10% 할인 · 해외가맹점 10% 할인 · 30만원 이상",
+      "keywords": [
+        "On&Off",
+        "온앤오프",
+        "BC 바로"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·연체료·각종 수수료·이자",
+        "제세공과금(세금·상하수도·전기·가스)",
+        "아파트관리비",
+        "초·중·고 납입금·대학등록금",
+        "기프트·선불카드 구매·충전",
+        "상품권 구매금액",
+        "4대보험·과태료·범칙금"
+      ]
+    },
+    {
+      "id": "bc-modu-card",
+      "brand": "BC바로",
+      "name": "BC 바로 모두의카드",
+      "short": "모두의카드",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 300000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "대중교통 15% 할인 · OTT/스트리밍 15% 할인 · 이동통신요금 5% 할인 · 30만원 이상",
+      "keywords": [
+        "모두의카드",
+        "BC 모두의",
+        "MODU"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·연체료·각종 수수료·이자",
+        "제세공과금(세금·상하수도·전기·가스)",
+        "아파트관리비",
+        "초·중·고 납입금·대학등록금",
+        "기프트·선불카드 구매·충전",
+        "상품권 구매금액",
+        "4대보험·과태료·범칙금"
+      ]
+    },
+    {
+      "id": "bc-kbank-hidden",
+      "brand": "BC바로",
+      "name": "BC 바로 케이뱅크 히든카드",
+      "short": "케이뱅크 히든",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 400000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "온라인 간편결제 6% 할인 · 해외결제 2% 할인 · 무이자할부 2~3개월 서비스 · 40만원 이상",
+      "keywords": [
+        "케이뱅크 히든",
+        "히든카드",
+        "K뱅크"
+      ],
+      "exclusions": [
+        "단기·장기카드대출(현금서비스·카드론)",
+        "연회비·연체료·각종 수수료·이자",
+        "제세공과금(세금·상하수도·전기·가스)",
+        "아파트관리비",
+        "초·중·고 납입금·대학등록금",
+        "기프트·선불카드 구매·충전",
+        "상품권 구매금액",
+        "4대보험·과태료·범칙금"
+      ]
+    },
+    {
+      "id": "ibk-kpass-credit",
+      "brand": "IBK기업",
+      "name": "IBK기업 K-패스(신용)",
+      "short": "IBK K-패스",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 200000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "gasoline",
+        "perL": 40
+      },
+      "note": "대중교통 최대 300원 할인 · 주유 40원/L 할인 · 통신 3% 할인 · 20만원 이상",
+      "keywords": [
+        "K-패스",
+        "IBK K-패스",
+        "K패스"
+      ],
+      "exclusions": [
+        "각종 세금·공과금(국세·지방세·관세)",
+        "4대보험·대학(대학원)등록금·초중고 부담금",
+        "각종 수수료·이자",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·후불교통",
+        "단기카드대출(현금서비스)",
+        "장기카드대출(카드론)",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "ibk-point38",
+      "brand": "IBK기업",
+      "name": "IBK기업 IBK포인트3.8(신용)",
+      "short": "IBK포인트3.8",
+      "cancelRule": "cancelMonth",
+      "tiers": [
+        {
+          "amt": 500000,
+          "benefit": 0
+        }
+      ],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "국내외 가맹점 1.5% 적립 · 해외 가맹점 5% 적립 · 온라인쇼핑 0.5% 적립 · 50만원 이상",
+      "keywords": [
+        "IBK포인트",
+        "IBK포인트3.8",
+        "포인트 3.8"
+      ],
+      "exclusions": [
+        "각종 세금·공과금(국세·지방세·관세)",
+        "4대보험·대학(대학원)등록금·초중고 부담금",
+        "각종 수수료·이자",
+        "상품권·선불카드 구입·충전",
+        "아파트관리비·후불교통",
+        "단기카드대출(현금서비스)",
+        "장기카드대출(카드론)",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "kakao-friends-check",
+      "brand": "카카오뱅크",
+      "name": "카카오뱅크 프렌즈 체크카드",
+      "short": "프렌즈 체크",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "평일 0.2% 캐시백 · 주말/공휴일 0.4% 캐시백 · 인기 가맹점 캐시백 프로모션 · 전월실적 없음",
+      "keywords": [
+        "카카오뱅크",
+        "프렌즈 체크",
+        "카카오뱅크 체크"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·4대보험",
+        "아파트관리비·대학등록금",
+        "상품권·기프트카드 구매·충전",
+        "선불카드·충전금액",
+        "무이자할부",
+        "현금서비스·카드대출·수수료·이자",
+        "연회비",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "kbank-one-check",
+      "brand": "케이뱅크",
+      "name": "케이뱅크 ONE 체크카드",
+      "short": "ONE 체크",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "대중교통 5천원 캐시백 · 온·오프라인 0.6~1.1% 무제한 캐시백 · 자주 쓰는 곳에서 5%, 3번 결제 시 마다 1천원 캐시백 · 전월실적 없음",
+      "keywords": [
+        "케이뱅크",
+        "ONE 체크",
+        "K뱅크"
+      ],
+      "exclusions": [
+        "국세·지방세·공과금·4대보험",
+        "아파트관리비·대학등록금",
+        "상품권·기프트카드·선불카드",
+        "무이자할부",
+        "현금서비스·카드대출·수수료·이자",
+        "연회비",
+        "대중교통 후불교통",
+        "거래 취소금액"
+      ]
+    },
+    {
+      "id": "tossbank-check",
+      "brand": "토스뱅크",
+      "name": "토스뱅크 체크카드",
+      "short": "토스뱅크 체크",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": {
+        "grade": "none",
+        "perL": 0
+      },
+      "note": "전월실적 없이 편의점·대중교통·커피 등 영역별 최대 500원 캐시백 · 해외 결제·ATM 수수료 무료",
+      "keywords": [
+        "토스뱅크",
+        "토스뱅크 체크",
+        "스위치 캐시백"
+      ],
+      "exclusions": [
+        "국세·지방세·범칙금·과태료·4대보험",
+        "각종 수수료·이자·연체료",
+        "상품권·기프트·선불카드·포인트 충전",
+        "현금인출금액",
+        "백화점·할인점 입점 임대매장",
+        "해외 결제건",
+        "간편결제(PG명) 결제",
+        "대중교통 외 시외·고속버스·택시"
+      ]
     }
   ]
 }

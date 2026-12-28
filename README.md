@@ -39,6 +39,37 @@ https://raw.githubusercontent.com/yongyongs/card-check-rules/main/cards.json
 검증 스크립트(`scripts/validate.py`)가 스키마뿐 아니라 이 규칙(태그·URL·스킴·단독 4자리 숫자)도
 자동으로 검사합니다.
 
+## 수록 범위 (v1.1.0 · 2026-12-28)
+
+2023~2026년에 출시·판매되었거나 최근까지 널리 쓰인 국내 신용·체크카드 **100종**을 담았습니다.
+최근 3년 안에 신규 발급이 중단된 인기 단종 카드도 포함하며, 해당 카드는 `note` 끝에 `(단종)`으로 표시합니다(단종 10종).
+
+| 카드사 | 취소 차감 `cancelRule` | 카드 수 |
+| --- | --- | --- |
+| 신한카드 | `approvalMonth` | 15 |
+| KB국민 | `cancelMonth` | 13 |
+| 삼성카드 | `cancelMonth` | 11 |
+| 현대카드 | `approvalMonth` | 15 |
+| 롯데카드 | `cancelMonth` | 10 |
+| 하나카드 | `cancelMonth` | 10 |
+| 우리카드 | `cancelMonth` | 9 |
+| NH농협 | `cancelMonth` | 8 |
+| BC바로 | `cancelMonth` | 4 |
+| IBK기업 | `cancelMonth` | 2 |
+| 카카오뱅크 · 케이뱅크 · 토스뱅크 | `cancelMonth` | 각 1 |
+
+- 단종 표시 카드: 신한카드 더모아(The More), Deep Dream, Deep Dream Platinum+, Hi-Point / KB국민 탄탄대로 올쇼핑 티타늄카드 / 현대카드ZERO Edition2(할인형·포인트형), 현대카드Z family, 현대카드Z work, 네이버 현대카드 Edition2
+- `tiers`는 공개된 전월실적 구간(원 단위 `amt`)이며, 월 혜택 한도가 선택형·이용 패턴에 따라 달라지는 카드는 `benefit`을 `0`으로 두었습니다. 실적 조건이 없는 무실적 카드는 `tiers: []`입니다.
+- `exclusions`는 각 카드사 공식 상품 페이지·상품설명서에 공통으로 기재된 실적 제외 항목을 요약한 것입니다.
+
+## 데이터 출처와 정확도
+
+- 카드고릴라(CardGorilla) 공개 카드 상세 요약(전월실적·주요 혜택·연회비)을 2026-12-28 기준으로 수집했습니다.
+- 주요 카드는 카드사 공식 상품 페이지·공지로 교차 확인했습니다(신한카드 Mr.Life·Deep Dream·Deep Dream Platinum+·Point Plan+·Discount Plan+·Hi-Point Plan+·Simple Plan+, KB국민 LG U+ 심플라이트, 삼성카드 4 V4·2 V4 발급 중단 안내, 현대카드 ZERO Edition2·Z family·Z work·네이버 현대카드 Edition2 발급 종료 안내, 하나카드 원더카드 2.0·트래블로그·MOVING, 롯데카드 LOCA 시리즈, 우리카드 카드의정석2, NH농협 올바른·zgm 시리즈, 토스뱅크 체크카드 등).
+- CARD PICK의 카드사 공식 요약을 실적 구간·발급 상태·제외 항목 교차 확인에 사용했습니다.
+- 금액·구간·혜택은 공개 시점 기준 요약이며, 카드사 사정으로 변경될 수 있습니다. **실제 청구·인정 여부는 카드사 공식 약관 기준 최종 확인 권장**합니다.
+- 발급 중단 여부를 확인하지 못한 카드는 `(단종)`을 표시하지 않았습니다(예: 삼성카드 2 V4·4 V4는 발급 중단은 공식 확인되나 전월실적 근거를 확인하지 못해 목록에서 제외).
+
 ## 구조
 
 ```
