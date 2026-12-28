@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-28",
+  "cards": [
+    {
+      "id": "hyundai-m-ed2",
+      "brand": "현대카드",
+      "name": "현대카드M 경차전용 Ed2",
+      "short": "현대카드M",
+      "cancelRule": "approvalMonth",
+      "tiers": [{ "amt": 300000, "benefit": 0 }],
+      "fuel": { "grade": "gasoline", "perL": 150 },
+      "note": "SK에너지·HD현대오일뱅크 주유 리터당 150원 할인 + M포인트 적립",
+      "keywords": ["현대카드M", "경차전용", "Ed2"],
+      "exclusions": ["할인받은 주유액", "세금·공과금", "아파트관리비", "무이자할부"]
+    },
+    {
+      "id": "kb-lgu-simplelight",
+      "brand": "KB국민",
+      "name": "KB국민 LGU+심플라이트",
+      "short": "KB LGU+",
+      "cancelRule": "cancelMonth",
+      "tiers": [{ "amt": 300000, "benefit": 12000 }, { "amt": 700000, "benefit": 17000 }],
+      "fuel": { "grade": "none", "perL": 0 },
+      "note": "통신비 자동납부 할인 · 1구간 12,000원 / 2구간 17,000원",
+      "keywords": ["LGU+", "심플라이트", "LG유플러스"],
+      "exclusions": ["할인받은 통신비 자동이체", "세금·관리비", "무이자할부"],
+      "recommend": {
+        "match": "LGU+",
+        "tags": "통신비 월 12,000원 할인",
+        "fee": "연회비 없음",
+        "require": 300000,
+        "cap": 12000,
+        "rates": {}
+      }
+    },
+    {
+      "id": "shinhan-deep-dream",
+      "brand": "신한카드",
+      "name": "신한카드 Deep Dream",
+      "short": "Deep Dream",
+      "cancelRule": "approvalMonth",
+      "tiers": [{ "amt": 300000, "benefit": 0 }],
+      "fuel": { "grade": "none", "perL": 0 },
+      "note": "커피·베이커리 20% 할인 (전월 30만원 이상)",
+      "keywords": ["Deep Dream", "딥드림"],
+      "recommend": {
+        "match": "Deep Dream",
+        "tags": "커피 20% · 교통 10%",
+        "fee": "연회비 18,000원",
+        "require": 300000,
+        "cap": 20000,
+        "rates": { "cafe": 0.2, "move": 0.1, "food": 0.05 }
+      }
+    },
+    {
+      "id": "samsung-taptap-o",
+      "brand": "삼성카드",
+      "name": "삼성카드 taptap O",
+      "short": "taptap O",
+      "cancelRule": "cancelMonth",
+      "tiers": [{ "amt": 300000, "benefit": 0 }],
+      "fuel": { "grade": "gasoline", "perL": 60 },
+      "note": "주유·통신·대중교통 10% 할인 (전월 30만원 이상)",
+      "keywords": ["taptap O", "탭탭"]
+    },
+    {
+      "id": "lotte-loca-likit-12",
+      "brand": "롯데카드",
+      "name": "롯데카드 LOCA LIKIT 1.2",
+      "short": "LOCA LIKIT",
+      "cancelRule": "cancelMonth",
+      "tiers": [{ "amt": 300000, "benefit": 0 }],
+      "fuel": { "grade": "gasoline", "perL": 60 },
+      "note": "온라인 쇼핑 10% · 주유 리터당 60원 할인",
+      "keywords": ["LOCA LIKIT", "로카라이킷"],
+      "recommend": {
+        "match": "LOCA LIKIT",
+        "tags": "커피·편의점 15% · 쇼핑 7%",
+        "fee": "연회비 12,000원",
+        "require": 300000,
+        "cap": 25000,
+        "rates": { "cafe": 0.15, "shop": 0.07, "food": 0.05 }
+      }
+    },
+    {
+      "id": "hana-wonder",
+      "brand": "하나카드",
+      "name": "하나카드 원더카드",
+      "short": "원더카드",
+      "cancelRule": "cancelMonth",
+      "tiers": [{ "amt": 300000, "benefit": 0 }],
+      "fuel": { "grade": "none", "perL": 0 },
+      "note": "간편결제 10% 할인 (전월 30만원 이상)",
+      "keywords": ["원더카드", "WONDER"]
+    },
+    {
+      "id": "woori-card-every-1",
+      "brand": "우리카드",
+      "name": "우리카드 카드의정석 EVERY 1",
+      "short": "EVERY 1",
+      "cancelRule": "cancelMonth",
+      "tiers": [{ "amt": 300000, "benefit": 0 }],
+      "fuel": { "grade": "none", "perL": 0 },
+      "note": "국내외 결제 1% 적립 (전월 30만원 이상)",
+      "keywords": ["EVERY 1", "카드의정석"]
+    },
+    {
+      "id": "nh-flex",
+      "brand": "NH농협",
+      "name": "NH농협 올바른 FLEX",
+      "short": "올바른 FLEX",
+      "cancelRule": "cancelMonth",
+      "tiers": [{ "amt": 300000, "benefit": 0 }],
+      "fuel": { "grade": "none", "perL": 0 },
+      "note": "생활 영역 맞춤 할인 (전월 30만원 이상)",
+      "keywords": ["올바른 FLEX", "올바른"],
+      "recommend": {
+        "match": "올바른 FLEX",
+        "tags": "주유·마트·외식 10%",
+        "fee": "연회비 12,000원",
+        "require": 300000,
+        "cap": 20000,
+        "rates": { "fuel": 0.1, "mart": 0.1, "food": 0.1 }
+      }
+    },
+    {
+      "id": "shinhan-mr-life",
+      "brand": "신한카드",
+      "name": "신한카드 Mr.Life",
+      "short": "Mr.Life",
+      "cancelRule": "approvalMonth",
+      "tiers": [{ "amt": 300000, "benefit": 0 }],
+      "fuel": { "grade": "none", "perL": 0 },
+      "note": "공과금·통신 10% 할인 (전월 30만원 이상)",
+      "keywords": ["Mr.Life", "미스터라이프"]
+    },
+    {
+      "id": "hyundai-m-boost",
+      "brand": "현대카드",
+      "name": "현대카드 M BOOST",
+      "short": "M BOOST",
+      "cancelRule": "approvalMonth",
+      "tiers": [{ "amt": 300000, "benefit": 0 }],
+      "fuel": { "grade": "gasoline", "perL": 40 },
+      "note": "주유·마트·통신 5% M포인트 적립",
+      "keywords": ["M BOOST", "엠부스트"]
+    },
+    {
+      "id": "samsung-id-on",
+      "brand": "삼성카드",
+      "name": "삼성카드 iD ON",
+      "short": "iD ON",
+      "cancelRule": "cancelMonth",
+      "tiers": [{ "amt": 300000, "benefit": 0 }],
+      "fuel": { "grade": "none", "perL": 0 },
+      "note": "배달앱 30% · 온라인쇼핑 10% 할인",
+      "keywords": ["iD ON", "아이디온"],
+      "exclusions": ["교통·통신·온라인간편결제 할인 건"],
+      "recommend": {
+        "match": "iD ON",
+        "tags": "배달앱 30% · 온라인쇼핑 10%",
+        "fee": "연회비 15,000원",
+        "require": 300000,
+        "cap": 30000,
+        "rates": { "food": 0.3, "shop": 0.1 }
+      }
+    },
+    {
+      "id": "kb-my-wesh",
+      "brand": "KB국민",
+      "name": "KB국민 My WE:SH",
+      "short": "My WE:SH",
+      "cancelRule": "cancelMonth",
+      "tiers": [{ "amt": 400000, "benefit": 0 }],
+      "fuel": { "grade": "none", "perL": 0 },
+      "note": "마트·커피·외식 10% 할인",
+      "keywords": ["My WE:SH", "마이위시"],
+      "exclusions": ["할인받은 결제 건"],
+      "recommend": {
+        "match": "My WE:SH",
+        "tags": "마트·커피·외식 10%",
+        "fee": "연회비 15,000원",
+        "require": 400000,
+        "cap": 20000,
+        "rates": { "mart": 0.1, "cafe": 0.1, "food": 0.05 }
+      }
+    },
+    {
+      "id": "hyundai-m",
+      "brand": "현대카드",
+      "name": "현대카드 M",
+      "short": "현대 M",
+      "cancelRule": "approvalMonth",
+      "tiers": [{ "amt": 300000, "benefit": 0 }],
+      "fuel": { "grade": "gasoline", "perL": 150 },
+      "note": "주유 리터당 150원 · 마트 5% 적립",
+      "keywords": ["현대카드M", "M포인트"],
+      "recommend": {
+        "match": "현대카드M",
+        "tags": "주유 리터당 150원 · 마트 5%",
+        "fee": "연회비 10,000원",
+        "require": 300000,
+        "cap": 30000,
+        "rates": { "fuel": 0.1, "mart": 0.05, "cafe": 0.05 }
+      }
+    },
+    {
+      "id": "hana-travelog",
+      "brand": "하나카드",
+      "name": "하나카드 트래블로그",
+      "short": "트래블로그",
+      "cancelRule": "cancelMonth",
+      "tiers": [],
+      "fuel": { "grade": "none", "perL": 0 },
+      "note": "해외 결제·환전 수수료 무료",
+      "keywords": ["트래블로그", "TRAVELOG"],
+      "recommend": {
+        "match": "트래블로그",
+        "tags": "해외 결제·환전 수수료 무료",
+        "fee": "연회비 없음",
+        "require": 0,
+        "cap": 0,
+        "rates": {}
+      }
+    }
+  ]
+}
