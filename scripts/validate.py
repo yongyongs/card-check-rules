@@ -68,8 +68,10 @@ def check_semantics(cards_doc, errors):
             errors.append("%s: URL 처럼 보이는 값이 있습니다" % path)
         if SCHEME_RE.search(s):
             errors.append("%s: 스크립트/데이터 스킴이 있습니다" % path)
-        # 카드 이름/혜택 문구에는 4자리 단독 숫자가 없어야 한다(카드 뒷자리 방지)
-        if FOUR_DIGITS_RE.search(s) and not re.fullmatch(r"[0-9a-z-]+", s):
+        # 카드 이름/혜택 문구에는 4자리 단독 숫자가 없어야 한다(카드 뒷자리 방지).
+        # id(영소문자·숫자·하이픈 슬러그)만 예외다.
+        is_id = path.endswith("].id")
+        if not is_id and FOUR_DIGITS_RE.search(s):
             errors.append("%s: 단독 4자리 숫자가 있습니다 (%r)" % (path, s))
 
     seen_ids = set()
